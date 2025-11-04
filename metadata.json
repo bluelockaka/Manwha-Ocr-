@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Manga Panel Analyzer AI",
+  "description": "An AI-powered tool to analyze manga and manhwa panels. It extracts text (OCR), describes visual details, and maintains right-to-left reading order. Features include quick summaries, detailed panel breakdowns, and complex query analysis with Gemini.",
+  "requestFramePermissions": []
+}
